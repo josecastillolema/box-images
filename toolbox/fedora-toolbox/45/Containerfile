@@ -37,6 +37,7 @@ RUN dnf install -y \
     tmate \
     trash-cli \
     wdisplays \
+    wf-recorder \
     wl-mirror \
     xev \
     yq \
